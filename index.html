@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>SkillSwap campus</title>
+        <link rel="stylesheet"
+        href="style.css">
+    </head>
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+              margin: 0;
+             background: -moz-linear-gradient(to right,#2E8B57,#3CB371);
+        }
+        header{
+            color:white;
+            text-align: center;
+            padding: 40px 20px;
+            background: -moz-linear-gradient(to right,#2E8B57,#3CB371);
+            background-color: #4CAF50;
+        }
+        header h1{
+            margin: 0;
+            font-size: 40px;
+            font-weight: bold;
+        }
+        header p{
+            margin-top: 10px;
+            font-size: 18px;
+        }
+        section{
+            padding: 30px;
+            max-width: 800 px;
+            margin: auto;
+        }
+        h2{
+            color: #2E8B57;
+        }
+        form{
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 10px
+            rgba(0,0,0,0.1);
+        }
+        .card{
+            background: white;
+            padding: 20px;
+             margin-top: 15px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 10px
+            rgba(0,0,0,0.1);
+            transition:transform 0.2s;
+        }
+        .card hover{
+            transform:scale(1.02);
+        }
+        input{
+            padding: 10px;
+            width: 100%;
+            margin-top: 5px;
+            margin-bottom: 15 px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+        button{
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #2E8B57;
+            font-size: 16px;
+        }
+        button:hover{
+            
+            background:#256f46;
+        }
+    </style>
+    <body>
+        
+        <header>
+            <h1>SkillSwap Campus</h1>
+            <p>Connect.Learn.Grow.</p>
+        </header>
+        <section id="about">
+            <h2>About</h2>
+            <p>
+                Skillswap campus helps students connect with peers to exchange skills.
+                If you know something and want to learn something else, this platform helps you find the right person.
+            </p>
+        </section>
+        <section id="form">
+            <h2>Post your skill</h2>
+            <form>
+                <label>Name:</label><br>
+                <input type="text"><br><br>
+                <label>Skill you know:</label><br>
+                <input type="text"><br><br>
+                <label>Skill you want to learn:</label><br>
+                <input type="text"><br><br>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+        <section id="Students">
+            <h2>Available students</h2>
+            <div class="Card">
+                <h3>Nuha</h3>
+                <p>Knows: HTML</p>
+                <P>Wants to learn: python</P>
+            </div>
+            <div class="Card">
+                <h3>Shefina</h3>
+                <p>Knows: Canva</p>
+                <p>Wants to learn: Web development</p>
+            </div>
+        </section>
+
+        
+    </body>
+</html>
